@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relógio e Temperatura em Tempo Real</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Monitor de Tempo e Clima</h1>
+        
+    
+        <div class="card clock-card">
+            <h2>Horário Local</h2>
+            <div id="clock" class="display">00:00:00</div>
+        </div>
+
+        <div class="card weather-card">
+            <h2>Condições Climáticas</h2>
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="Digite uma cidade..." value="Guarulhos">
+                <button id="search-btn">Buscar</button>
+            </div>
+            
+            <div id="weather-info">
+                <div id="city-name" class="location">Carregando...</div>
+                <div class="weather-details">
+                    <div id="temperature" class="display">-- °C</div>
+                    <div id="condition" class="condition-text">Aguardando...</div>
+                </div>
+            </div>
+            
+            <button id="refresh-btn" class="secondary-btn">Atualizar Temperatura</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
